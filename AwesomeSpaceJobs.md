@@ -50,7 +50,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Boeing | Defense Contractor | Global Locations | [Careers](https://jobs.boeing.com/) |
 | Bryce Tech | Space/defense/biosecurity analytics and consulting | Alexandria, VA | [Careers](https://brycetech.com/careers) |
 | Busek | In-space electric propulsion and spacecraft hardware | Natick, MA | [Careers](https://www.busek.com/careers) |
-| CACI | National-security space sensors, geospatial intelligence, and human spaceflight support (acquired ARKA Group, March 2026) | Reston, VA; other U.S. sites | [Careers](https://careers.caci.com/) |
+| CACI | National-security space sensors, geospatial intelligence, and human spaceflight support (acquired ARKA Group, March 2026) | Reston, VA | [Careers](https://careers.caci.com/) |
 | Capella Space | SAR Earth-observation satellites (IonQ subsidiary; openings are posted on IonQ's board) | USA, Europe | [Careers](https://www.ionq.com/careers) |
 | CesiumAstro | Software-defined phased array communication payloads for airborne and in-orbit platforms | USA, UK | [Careers](https://www.cesiumastro.com/careers) |
 | ClearSpace | Active-debris-removal / in-orbit-servicing (ESA's ClearSpace-1 mission) | Renens, Switzerland; Germany, Luxembourg, UK | [Careers](https://clearspace.today/joinclearspace) |
