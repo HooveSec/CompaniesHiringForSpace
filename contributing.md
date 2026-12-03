@@ -21,6 +21,7 @@ Skip entries with no careers/hiring page, pure media companies posing as employe
 | `AwesomeSpaceJobs.md` | Company · Mission · Locations · Careers Link |
 | `AwesomeSpaceInternships.md` | Company · Location · Job Types · Link |
 | `AwesomeSpaceSkillbridges.md` | Company · Location · Job Types · Link / Email |
+| `AwesomeSpaceResources.md` | Resource · What it is · Link |
 
 4. Write a short, factual mission / role blurb — no marketing slogans.
 5. Prefer the employer’s own careers domain over third-party aggregators when both exist.
