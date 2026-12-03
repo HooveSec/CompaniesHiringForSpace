@@ -178,7 +178,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | SES | Commercial satellite fleet operator providing global broadcast, connectivity, and data services, with a government/defense joint venture (GovSat) | Washington, DC, Virginia | [Careers](https://careers.sessd.com/) |
 | Sierra Space | Commercial Space and Defense | USA | [Careers](https://www.sierraspace.com/careers/) |
 | Skylo | Direct to cell | India, Finland, USA, London | [Careers](https://www.skylo.tech/careers) |
-| Skyroot Aerospace | Futuristic space-launch vehicle design and building | India | [Careers](https://skyroot.in/career.html) |
+| Skyroot Aerospace | Futuristic space-launch vehicle design and building | India | [Careers](https://www.skyroot.in/careers) |
 | Skyrora | UK orbital launch vehicle developer | Edinburgh, Scotland, UK | [Careers](https://skyrora.com/career/) |
 | SkyWatch | Marketplace making Earth-observation satellite imagery accessible via unified catalog/API | Kitchener-Waterloo, Canada | [Careers](https://skywatch.com/careers/) |
 | Slingshot Aerospace | Space Data Analysis | USA, UK | [Careers](https://www.slingshot.space/careers) |
