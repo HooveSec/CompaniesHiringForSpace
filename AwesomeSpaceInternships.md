@@ -68,6 +68,7 @@ Companies and agencies with space-related internship, co-op, or early-career pro
 | Rocket Lab | USA, New Zealand, Australia | Engineering, manufacturing, software development, operations | [Internships](https://rocketlabcorp.com/careers/internships/) |
 | Saber Astronautics | USA (Colorado lab); Australia | Paid space-engineer and software internships in mission ops / space-environment software (USA window typically March–May; Australia via DIIP) | [Internships](https://www.saberastro.com/internships) |
 | Satellogic | EU | Earth observation satellites | [Careers](https://satellogic.bamboohr.com/careers) |
+| Scout Space | Reston, VA | Summer 2027 internships, including computer vision and embedded firmware, on the same board as full-time roles (remote and hybrid listed) | [Internships](https://job-boards.greenhouse.io/scoutspace) |
 | Sierra Nevada Corporation (SNC) | Sparks, NV; Centennial, CO; Herndon, VA; Plano, TX; Hagerstown, MD | Engineering, cybersecurity, IT, finance | [Student Careers](https://www.sncorp.com/careers/students-early-career) |
 | Sierra Space | USA | Commercial space and defense | [Internships](https://sierraspace.com/careers/internship/) |
 | Space Dynamics Laboratory | Logan, UT; Huntsville, AL; Albuquerque, NM; other SDL sites | University internship program across sensors, spacecraft, mission systems, software, and related labs | [Internships](https://www.sdl.usu.edu/careers/internships) |
