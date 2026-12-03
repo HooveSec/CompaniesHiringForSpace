@@ -22,6 +22,7 @@ Built for security engineers, satellite/systems engineers, IT, and anyone else t
 | [Awesome Space Media](AwesomeSpaceMedia.md) | Blogs, papers, talks, and playlists worth following |
 | [Awesome Space Books](AwesomeSpaceBooks.md) | Textbooks, autobiographies, and current favorite-list picks |
 | [Awesome Space Open Source](AwesomeSpaceOpenSource.md) | Open data, APIs, flight software, and cyber practice stacks |
+| [Awesome Space Resources](AwesomeSpaceResources.md) | Job boards, communities, fellowships, and clearance starting points |
 
 ## How to use this repo
 
