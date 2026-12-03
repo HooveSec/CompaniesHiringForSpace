@@ -15,10 +15,11 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | --- | --- | --- | --- |
 | a.i. solutions | Space engineering services | USA | [Careers](https://ai-solutions.com/careers/) |
 | Advanced Space | Cislunar and deep-space mission design, flight dynamics, and mission software | Westminster, CO | [Careers](https://advancedspace.com/careers/) |
+| Aegis Aerospace | Space and defense engineering, including space testing, flight and ground systems, lunar systems, and cyber/IT | Webster, TX | [Careers](https://aegisaero.com/careers/) |
 | Agile Space Industries | In-space chemical propulsion | Durango, CO | [Careers](https://agilespaceindustries.com/careers) |
 | Agnikul Cosmos | Engineering, Single stage suborbital rockets | India | [Careers](https://agnikul.in/#/career) |
 | Airbus U.S. Space & Defense | U.S. defense and space systems contractor | USA | [Careers](https://airbusspaceanddefense.applicantpro.com/jobs/) |
-| Albedo | Very-low-Earth-orbit imaging satellites for commercial and national-security data | Denver, CO | [Careers](https://albedo.com/careers) |
+| Albedo | Very-low-Earth-orbit imaging satellites for commercial and national-security data | Denver, CO | [Careers](https://albedo.com/company#join) |
 | Alen Space | Nanosatellite manufacturer designing, building, and operating small satellites and constellations | Vigo, Spain | [Careers](https://alen-space.jobs.personio.com/) |
 | ALL.SPACE | Multi-link communications | United States, United Kingdom | [Careers](https://www.all.space/careers) |
 | Altius Space Machines | Satellite servicing/robotics (rendezvous & capture, docking mechanisms); part of Voyager Technologies | Broomfield, CO | [Careers](https://voyagertechnologies.com/company/join-us/) |
@@ -30,41 +31,41 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Arctos | Research & Development | USA | [Careers](https://arctos-us.com/careers/) |
 | ArianeGroup | Ariane launch vehicles and space transportation | France; Germany | [Careers](https://www.ariane.group/en/careers/) |
 | Arianespace | Satellite Launch Company | USA, French Guiana, France, Singapore, Japan | [Careers](https://www.arianespace.com/careers/) |
-| Arka | Defense Contractor | USA, UK | [Careers](https://arka.org/careers/) |
 | AST SpaceMobile | Space-Based 5G Cellular Broadband | USA | [Careers](https://ast-science.com/company/careers/) |
 | Astra | Launch Services (600KG to LEO) | California, USA | [Careers](https://astra.com/careers/) |
 | Astranis | Dedicated Communications Satellites | San Francisco, California | [Careers](https://job-boards.greenhouse.io/astranis) |
 | Astrobotic | Lunar logistics - landers and rovers for NASA CLPS and commercial lunar delivery | Pittsburgh, PA; Mojave, CA | [Careers](https://www.astrobotic.com/company/careers/) |
-| AstroForge | Asteroid mining | Seal Beach, California | [Careers](https://www.astroforge.io/careers) |
+| AstroForge | Asteroid mining | Seal Beach, California | [Careers](https://www.astroforge.com/careers) |
 | Astroscale | Space On-Orbit Servicing (debris removal) | USA, Japan, United Kingdom, France, Israel | [Careers](https://www.astroscale.com/en/careers) |
 | Atlas Space Operations | Ground-Software-as-a-Service; federated global antenna network for satellite communications | Traverse City, MI | [Careers](https://atlasspace.com/careers/) |
-| Atmos Space Cargo | Orbital return vehicles for cargo back from space | Lichtenau, Germany; Illkirch-Graffenstaden, France | [Careers](https://atmos-space-cargo.com/careers) |
-| Audacy | Space communications network providing continuous satellite/launch-vehicle connectivity | Mountain View, CA | [Careers](http://audacy.space/pages/about/careers) |
+| Atmos Space Cargo | Orbital return vehicles for cargo back from space | Lichtenau, Germany; Illkirch-Graffenstaden, France | [Careers](https://jobs.world.luccasoftware.com/atmos-space-cargo) |
 | Avio | Vega launch vehicles and space propulsion | Colleferro, Italy | [Careers](https://www.avio.com/career) |
 | Axiom Space | Commercial Space Station | Texas, USA | [Careers](https://www.axiomspace.com/careers) |
 | BAE Systems Space & Mission Systems | National defense and civil space, remote sensing, and mission systems (formerly Ball Aerospace) | Colorado, USA | [Careers](https://jobs.baesystems.com/global/en/space-and-mission-systems) |
-| Bellatrix Aerospace | In-space propulsion systems | India | [Careers](https://www.linkedin.com/company/bellatrix-aerospace/jobs/) |
 | Benchmark Space Systems | In-space chemical and electric propulsion for small satellites | Burlington, VT; Pleasanton, CA | [Careers](https://www.benchmarkspacesystems.com/) |
 | Beyond Gravity | Satellite and launcher hardware (structures, mechanisms, electronics, and payload dispensers) | Zürich, Switzerland; Gothenburg and Linköping, Sweden | [Careers](https://www.beyondgravity.com/en/careers) |
-| BlackSky | Space-Based Intelligence | USA / UK | [Careers](https://www.blacksky.com/careers/) |
-| Blue Canyon | Turnkey small satellite solutions | Colorado, USA | [Careers](https://www.bluecanyontech.com/careers) |
+| BlackSky | Space-Based Intelligence | USA / UK | [Careers](https://blacksky.com/company/careers/) |
+| Blue Canyon | Small-satellite buses and components; now part of MDA Space USA, whose brand careers page says the site is still being updated | Lafayette, CO; Boulder, CO | [Careers](https://bluecanyontech.bamboohr.com/careers) |
 | Blue Origin | Space Tourism, Space Exploration | USA | [Careers](https://www.blueorigin.com/careers/search) |
 | bluShift Aerospace | Employee-owned rocket company developing bio-derived hybrid propulsion for smallsat launch | Brunswick, ME | [Careers](https://www.blushiftaerospace.com/careers) |
 | Boeing | Defense Contractor | Global Locations | [Careers](https://jobs.boeing.com/) |
 | Bryce Tech | Space/defense/biosecurity analytics and consulting | Alexandria, VA | [Careers](https://brycetech.com/careers) |
 | Busek | In-space electric propulsion and spacecraft hardware | Natick, MA | [Careers](https://www.busek.com/careers) |
+| CACI | National-security space sensors, geospatial intelligence, and human spaceflight support (acquired ARKA Group, March 2026) | Reston, VA | [Careers](https://careers.caci.com/) |
 | Capella Space | SAR Earth-observation satellites (IonQ subsidiary; openings are posted on IonQ's board) | USA, Europe | [Careers](https://www.ionq.com/careers) |
 | CesiumAstro | Software-defined phased array communication payloads for airborne and in-orbit platforms | USA, UK | [Careers](https://www.cesiumastro.com/careers) |
 | ClearSpace | Active-debris-removal / in-orbit-servicing (ESA's ClearSpace-1 mission) | Renens, Switzerland; Germany, Luxembourg, UK | [Careers](https://clearspace.today/joinclearspace) |
 | CNES | French national space agency | Paris and Toulouse, France | [Careers](https://recrutement.cnes.fr/en/annonces) |
-| ConstellR | Smart Farming and Climate Monitoring from Space | Germany, France, UK, Belgium | [Careers](https://constellr.recruitee.com/) |
+| ConstellR | Smart Farming and Climate Monitoring from Space | Germany, France, UK, Belgium | [Careers](https://job-boards.eu.greenhouse.io/constellrgmbh) |
 | Craft Prospect | Onboard satellite software and space-data systems | Glasgow, UK | [Careers](https://www.craftprospect.com/careers) |
+| Craig Technologies | Aerospace and defense engineering for government and commercial customers, including range operations | Merritt Island, FL; Houston, TX | [Careers](https://craigtechinc.com/careers/) |
 | D-Orbit | Space logistics, last-mile satellite deployment, and in-orbit servicing | Fino Mornasco, Italy; other EU and USA sites | [Careers](https://careers.dorbit.space/) |
 | Dawn Aerospace | In-space propulsion and reusable rocket-powered aircraft | New Zealand; USA; Netherlands | [Careers](https://www.dawnaerospace.com/careers) |
 | Dhruva Space | Smallsats | India | [Careers](https://www.dhruvaspace.com/careers) |
 | DLR | German aerospace center, including space systems, launch, and mission research | Cologne, Germany; other German sites | [Careers](https://www.dlr.de/en/careers) |
 | Draper | Guidance, navigation, and control for aerospace, cybersecurity, and space systems | Cambridge, MA | [Careers](https://www.draper.com/careers) |
 | EchoStar | Satellite communications (Hughes, DISH, and related brands) | Colorado; Illinois; Maryland; Remote | [Careers](https://www.echostar.com/careers) |
+| Elveo | Direct-to-device satellite communications (Lynk's careers page redirects here; on-site and hybrid roles) | Chantilly, VA; Washington, DC area | [Careers](https://www.elveo.com/careers) |
 | EnduroSat | Software-defined satellites and end-to-end mission services | Sofia, Bulgaria; Denver, CO; Los Angeles, CA; other EU sites | [Careers](https://www.endurosat.com/careers/) |
 | Enpulsion | Manufacturer of FEEP electric propulsion systems for nano/microsatellites | Wiener Neustadt, Austria | [Careers](https://www.enpulsion.com/careers/) |
 | Epic Aerospace | Orbit transfer vehicles | Argentina; California | [Careers](https://epic-aerospace.com/) |
@@ -96,7 +97,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Impulse Space | Delivering payloads from LEO to MEO, GEO, and beyond | California, Colorado | [Careers](https://www.impulsespace.com/careers) |
 | In-Space Missions | Design, build and operate full satellite missions and deliver space-enabled complex solutions for global customers for use on Earth, near space and deep space | United Kingdom | [Careers](https://apply.workable.com/in-space/) |
 | Interorbital Systems (IOS) | Rocket, satellite, and spacecraft manufacturing and launch services | Mojave, CA | [Careers](https://www.interorbital.com/Careers.php) |
-| Interstellar Lab | Biofarming/ supply plant-based ingredients at scale on Earth and in Space | USA, France | [Careers](https://boards.greenhouse.io/interstellarlab) |
+| Interstellar Lab | Biofarming/ supply plant-based ingredients at scale on Earth and in Space | USA, France | [Careers](https://job-boards.greenhouse.io/interstellarlab) |
 | Interstellar Tech | Building the rocket of choice around the world | Japan | [Careers](https://www.istellartech.com/careers) |
 | Intuitive Machines | Lunar landers and NASA CLPS lunar delivery services | Houston, TX | [Careers](https://careers.intuitive.com/) |
 | Inversion Space | Reusable orbital reentry vehicles for rapid cargo return | Los Angeles, CA | [Careers](https://job-boards.greenhouse.io/inversionspace) |
@@ -112,24 +113,25 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Kinéis | Satellite Internet-of-Things constellation | Toulouse, France | [Careers](https://kineis.com/en/careers/) |
 | Kongsberg NanoAvionics | Small satellite mission integrator, manufacturing high-performance multi-purpose CubeSats, nanosatellites and small satellites | United States, Lithuania | [Careers](https://nanoavionics.com/our-careers/) |
 | Kongsberg Satellite Services (KSAT) | Global satellite ground-station network and satellite operations | Tromsø and Oslo, Norway | [Careers](https://careers.ksat.no/) |
+| Kratos Defense | Software-defined ground systems for satellite communications, space domain awareness, and missile warning (Kratos Space) | USA | [Careers](https://www.kratosdefense.com/careers) |
 | Kuva Space | Space-borne hyperspectral imaging and AI | Remote, Finland | [Careers](https://careers.kuvaspace.com/) |
-| Kymeta | Electronically steered antennas for mobile satellite connectivity | Redmond, WA | [Careers](https://www.kymetacorp.com/careers/) |
+| Kymeta | Electronically steered antennas for mobile satellite connectivity | Redmond, WA | [Careers](https://www.kymetacorp.com/about/careers) |
 | L3Harris Technologies | Space and mission systems, satellite communications, and defense electronics | Melbourne, FL; Palm Bay, FL; other USA sites | [Careers](https://careers.l3harris.com/en) |
 | Lanteris Space Systems | Satellite manufacturing (formerly Maxar Space Systems; now a wholly owned Intuitive Machines subsidiary) | Palo Alto, CA; San Jose, CA; Houston, TX | [Careers](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace) |
 | Latitude | Smallsat Launcher | France | [Careers](https://www.latitude.eu/careers) |
-| Leaf Space | Ground station as a service (GSaaS) | USA , Italy | [Careers](https://leaf.space/careers/) |
-| LeoLabs | Discover and Respond to Adversarial Space Activities with Next-Gen Radar | Washington, DC; Virginia | [Careers](https://leolabs.space/jobs/) |
+| Leaf Space | Ground station as a service (GSaaS); careers page lists hybrid and remote options | USA; Italy | [Careers](https://leaf.space/contact/work-with-us/) |
+| LeoLabs | Discover and Respond to Adversarial Space Activities with Next-Gen Radar | Washington, DC; Virginia | [Careers](https://leolabs.space/careers/) |
 | Lockheed Martin | Satellites, launch support, crewed exploration (Orion), and national security space | USA; international | [Careers](https://www.lockheedmartin.com/en-us/careers/) |
 | Loft Orbital | Space Infrastructure | Colorado, Remote - USA, San Francisco CA, Toulouse FR | [Careers](https://jobs.lever.co/loftorbital/) |
 | Long Wall | Containerized missile-defense systems and hypersonic flight-test vehicles (formerly ABL Space Systems) | Long Beach, CA; Huntsville, AL | [Careers](https://jobs.lever.co/longwall) |
 | LSE Space | Space services provider | Germany | [Careers](https://lsespace.com/career/) |
 | Lunar Outpost | Advanced Spacecraft and Robotics Solutions | Melbourne Australia, Foetz Luxembourg, Colorado USA | [Careers](https://www.lunaroutpost.com/careers) |
-| Lynk | Connect ordinary cell phones to low orbiting satellites | Washington, DC | [Careers](https://lynk.world/careers/) |
-| Maana Electric | ISRU technology producing solar panels from in-situ resources, lunar power infrastructure | Foetz, Luxembourg | [Careers](https://maanaelectric.com/career/) |
+| Maana Electric | ISRU technology producing solar panels from in-situ resources, lunar power infrastructure | Foetz, Luxembourg | [Careers](https://maanaelectric.com/careers) |
 | Magdrive | In-space electric propulsion | Harwell, UK | [Careers](https://magdrive.space/careers/) |
 | Magma Space | Precision spacecraft pointing (magnetically levitated reaction wheels and control-moment gyros) | Washington, DC | [Careers](https://magma-space.com/careers) |
 | MaiaSpace | Reusable small launch vehicle (an ArianeGroup company) | Paris–La Défense and Vernon, France; Kourou, French Guiana | [Careers](https://careers.maia-space.com/) |
 | MDA | Communications, Observations, and Space Exploration | Canada, US, UK | [Careers](https://mda.space/careers) |
+| Meridian Space | Customer-owned low-Earth-orbit communications networks (satellites, antennas, and ground). Separated from SpinLaunch in September 2026 | Long Beach, CA; London, UK | [Careers](https://www.meridianspace.com/careers) |
 | Millennium Space Systems | Small satellites for national security space (a Boeing company) | El Segundo, CA | [Careers](https://www.millennium-space.com/careers) |
 | Momentus | Space transportation and infrastructure services | San Jose, CA | [Careers](https://job-boards.greenhouse.io/momentus) |
 | Mu Space | Aerospace/satellite manufacturer and connectivity provider for Southeast Asia | Bangkok, Thailand | [Careers](https://muspacecorp.com/careers/) |
@@ -137,7 +139,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Mynaric | Laser optical communications terminals (Rocket Lab subsidiary since April 2026) | Munich, Germany | [Careers](https://mynaric.com/careers/all-open-positions/) |
 | Myriota | Satellite Internet-of-Things connectivity | Adelaide, Australia; US remote | [Careers](https://myriota.com/careers-and-culture/) |
 | NASA | All things space | USA | [Careers](https://www.nasa.gov/careers/) |
-| National Radio Astronomy Observatory | Deep Space Exploration and understanding | Virginia | [Careers](https://jobs.jobvite.com/nrao/jobs) |
+| National Radio Astronomy Observatory | Deep Space Exploration and understanding | Virginia | [Careers](https://public.nrao.edu/careers/) |
 | Near Space Labs | Geospatial Intelligence | USA, Spain | [Careers](https://nearspacelabs.com/careers/) |
 | Northrop Grumman | Defense Contractor | USA, UK, Australia | [Careers](https://www.northropgrumman.com/careers) |
 | NorthStar | Space domain awareness (NYSE American: NSTR as of October 2026) | Canada, Luxembourg, Remote | [Careers](https://northstar-data.com/careers/) |
@@ -151,7 +153,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Orbion | Small satellite electric propulsion technology and space systems | USA | [Careers](https://orbionspace.com/careers/) |
 | Orbit Fab | In-space spacecraft refueling services | Colorado | [Careers](https://www.orbitfab.com/careers/) |
 | Orbital Sidekick | Spectral Intelligence | USA, Remote | [Careers](https://www.orbitalsidekick.com/careers) |
-| OroraTech | Wildfire detection and monitoring from space | Greece, Germany | [Careers](https://ororatech.com/careers/) |
+| OroraTech | Wildfire detection and monitoring from space | Greece, Germany | [Careers](https://ororatech.com/company/careers) |
 | Oxford Space Systems | Deployable structures/antennas for satellites and spacecraft | Harwell, Oxfordshire, UK | [Careers](https://oxford.space/Recruitment/) |
 | PD Aerospace | Space Tourism | Japan | [Careers](https://pdas.co.jp/en/recruit/) |
 | Perigee Space | Orbital and sub-orbital launch vehicles | South Korea | [Careers](https://perigee.space/career/) |
@@ -171,17 +173,18 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | Revolution Space | In-space electric propulsion for satellites (formerly Accion Systems) | Boston / Wilmington, MA | [Careers](https://ats.rippling.com/revolutionspace/jobs) |
 | Rivada Space Networks | Low-Earth-orbit communications constellation | Munich, Germany | [Careers](https://rivadaspace.com/careers/) |
 | Rocket Factory Augsburg | Fair and cheap access to space - Launch | Germany, Portugal | [Careers](https://www.rfa.space/career/) |
-| Rocket Lab | Launch vehicles, spacecraft, and space systems | USA; New Zealand; Australia | [Careers](https://www.rocketlabusa.com/careers/) |
-| Rogue Space Systems | In-space robotic vehicles (Orbots) for satellite servicing and logistics | Laconia, NH | [Careers](https://rogue.space/careers/) |
+| Rocket Lab | Launch vehicles, spacecraft, and space systems | USA; New Zealand; Australia | [Careers](https://rocketlabcorp.com/careers/) |
 | RTX | Missiles, space sensors, and satellite systems (Raytheon, Collins, Pratt & Whitney) | USA | [Careers](https://careers.rtx.com/global/en) |
 | Saber Astronautics | Space-operations and space-environment software for civil, commercial, and defense missions | Colorado, USA; Australia | [Careers](https://www.saberastro.com/careers) |
 | Satellite Vu | High resolution thermal data from space | London | [Careers](https://www.satellitevu.com/careers) |
 | Satellogic | Earth Observation satellites | EU | [Careers](https://satellogic.com/company/careers/) |
+| Scout Space | On-board sensors, autonomy software, and data platforms for cross-orbit intelligence. Open roles are mostly remote or hybrid | Reston, VA | [Careers](https://job-boards.greenhouse.io/scoutspace) |
 | Sensar | InSAR satellite-data analytics monitoring ground/infrastructure movement | Rijswijk, Netherlands | [Careers](https://sensar.nl/en/careers/) |
 | SES | Commercial satellite fleet operator providing global broadcast, connectivity, and data services, with a government/defense joint venture (GovSat) | Washington, DC, Virginia | [Careers](https://careers.sessd.com/) |
+| Sidus Space | Satellite manufacturing and operations (LizzieSat), plus space hardware and data products. Headquartered on Florida's Space Coast | Florida Space Coast | [Careers](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=274f5796-403b-41e3-b324-309840b20c85&ccId=19000101_000001&lang=en_US) |
 | Sierra Space | Commercial Space and Defense | USA | [Careers](https://www.sierraspace.com/careers/) |
 | Skylo | Direct to cell | India, Finland, USA, London | [Careers](https://www.skylo.tech/careers) |
-| Skyroot Aerospace | Futuristic space-launch vehicle design and building | India | [Careers](https://skyroot.in/career.html) |
+| Skyroot Aerospace | Futuristic space-launch vehicle design and building | India | [Careers](https://www.skyroot.in/careers) |
 | Skyrora | UK orbital launch vehicle developer | Edinburgh, Scotland, UK | [Careers](https://skyrora.com/career/) |
 | SkyWatch | Marketplace making Earth-observation satellite imagery accessible via unified catalog/API | Kitchener-Waterloo, Canada | [Careers](https://skywatch.com/careers/) |
 | Slingshot Aerospace | Space Data Analysis | USA, UK | [Careers](https://www.slingshot.space/careers) |
@@ -194,7 +197,6 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | SpaceWorks Enterprises | Space and flight solutions | Atlanta | [Careers](https://www.spaceworks.aero/careers/#open-positions) |
 | SpaceX | Get to Mars, funded by launch and satellite internet | USA; some global | [Careers](https://www.spacex.com/careers) |
 | SpeQtral | Satellite and terrestrial quantum key distribution | Singapore | [Careers](https://speqtralquantum.com/resume-drop) |
-| SpinLaunch | Kinetic launch systems and Meridian broadband satellite constellation | Long Beach, CA; Albuquerque, NM | [Careers](https://jobs.ashbyhq.com/spinlaunch) |
 | Spire Global | Satellite data and analytics for weather, maritime, and aviation | San Francisco, CA; Boulder, CO; Glasgow, UK; Singapore | [Careers](https://spire.com/careers) |
 | Starfish Space | Satellite servicing vehicles (Otter) for life extension and disposal | Tukwila / Seattle, WA | [Careers](https://jobs.ashbyhq.com/starfish-space-inc) |
 | Stellar Amenities | Human-spaceflight systems for how the body holds up off Earth | Remote USA; Los Angeles, CA | [Careers](https://stellaramenities.space/careers) |
@@ -216,9 +218,8 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 | TrustPoint | Commercial alternative positioning, navigation, and timing | Dulles, VA | [Careers](https://trustpoint.breezy.hr/) |
 | Turion Space | Satellite manufacturing for space sustainability and national security | Irvine, CA | [Careers](https://jobs.ashbyhq.com/turion-space) |
 | Umbra | Develops synthetic aperture radar (SAR) satellites | Santa Barbara, CA | [Careers](https://www.umbra.space/careers) |
-| United Launch Alliance | Provides spacecraft launch services | Centennial, CO; Decatur, AL; various global locations | [Careers](https://www.ulalaunch.com/careers) |
+| United Launch Alliance | Provides spacecraft launch services | Denver and Pueblo, CO; Cape Canaveral, FL; Decatur, AL; Vandenberg, CA; other U.S. sites | [Careers](https://jobs.ulalaunch.com/) |
 | Universities Space Research Association | Supports space science research and education | Columbia, MD; various global locations | [Careers](https://www.usra.edu/careers) |
-| Uptake | Provides AI-driven analytics for various industries, including aerospace | Chicago, IL | [Careers](https://www.uptake.com/careers) |
 | Ursa Major | Develops and manufactures rocket engines | Berthoud, CO | [Careers](https://www.ursamajor.com/careers) |
 | Vantor | Spatial intelligence / satellite imagery and analytics (formerly Maxar Intelligence) | Westminster, CO; USA, UK, and other sites | [Careers](https://vantor.com/careers/) |
 | Varda Space | Develops in-space manufacturing technologies | Los Angeles, CA | [Careers](https://www.varda.com/careers) |
@@ -241,11 +242,14 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 - Adaptive Rocket Corporation (No activity since 2021)
 - Akash Systems (Not currently hiring but looks to have launched a SDR on SpaceX in 2025)
 - Analytical Space (Rebranded to Hedron; no confirmed hiring page found under either name)
+- Arka Group (CACI completed the acquisition on 9 March 2026; arka.org/careers redirects to caci.com/space — see CACI in the main list)
 - Asgard Space (Out of business per pinchbrook, domain gone)
 - Astralytical (boutique space-industry consulting; no employee careers page — solo/small-team advisory practice)
 - AstroComm (Seems like mom and pop shop that makes LNAs)
 - Atomos Space (Acquired by Katalyst Space Technologies in 2025 — see Katalyst Space Technologies in main list)
+- Audacy (audacy.space does not resolve as of 3 December 2026; no replacement careers page found)
 - Bagaveev Corporation (inactive per ycombinator; former domain now parked/unrelated)
+- Bellatrix Aerospace (bellatrix.aero has no careers page — /careers and /jobs return 404 as of 3 December 2026 — and the old LinkedIn jobs URL now redirects to the company profile)
 - BridgeComm / BridgeSat (optical wireless / laser satcom; careers domain no longer resolves as of Oct 2026)
 - Cemvita Factory (Company site is up; /careers and /join both 404 as of Oct 2026, and the work is industrial biotech rather than a space employer)
 - Earthcube (Rebranded to Preligens, then acquired by Safran — now operates as Safran.AI)
@@ -260,6 +264,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 - Intelsat (Acquired by SES; intelsat.com/careers and the SES Intelsat careers URL both 404 as of October 2026 — see SES in the main list)
 - Isotropic Systems (Rebranded to All.Space — already listed in main list)
 - Kubos (Acquired by Xplore, April 2022 — already listed in main list)
+- Lynk (Careers URL redirects to Elveo; see Elveo in the main list)
 - Leo Aerospace (Suspended operations Jan 2023, funding challenges)
 - Moon Express (Dormant as of 2025, no active operations)
 - Newrocket (not a space company)
@@ -272,6 +277,7 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 - QEYnet (satellite QKD, Canada; no dedicated careers page found)
 - Reaction Engines (Entered administration Oct 2024, ~172 staff laid off)
 - RedWorks (Mars regolith 3D-printing, CA; no dedicated careers page found)
+- Rogue Space Systems (rogue.space and /careers return HTTP 404 as of 3 December 2026; no confirmed replacement careers page)
 - Sen (space video-streaming company, UK; no dedicated careers page found)
 - ShipInSpace (very small space-tourism venture, UK; no confirmed active hiring)
 - Space Impulse (space-industry media/market-intelligence platform, not a hardware employer)
@@ -279,10 +285,12 @@ Curated list of space companies with mission, locations, and a careers link. Ent
 - Space Talos (No longer active; domain parked)
 - SpaceChain (blockchain-based satellite network; site restricted/403, no dedicated careers page found)
 - SpacePharma (Site live for microgravity lab services; no careers/jobs page — contact-only)
+- SpinLaunch (spinlaunch.com/careers and the old Ashby board return 404 as of 3 December 2026. Meridian Space separated the broadband-constellation business in September 2026 and posts openings on meridianspace.com/careers; SpinLaunch's own site no longer has an openings page)
 - STAR (name too generic/ambiguous to identify a specific company)
 - Stoffel Aerospace (balloon-based nanosatellite launch, MO; no dedicated careers page confirmed)
 - TimeTag.Space (space-grade timing devices, Graz; ~1 employee, no careers page)
 - TZero (Not a space company — blockchain trading platform, false entry)
 - UKAM (Industrial superhard tools manufacturer, no space-industry focus — false entry)
+- Uptake (Industrial AI analytics, not a space employer; uptake.com/careers returned HTTP 520 on 3 December 2026)
 - Vector Launch (Bankrupt 2019; assets acquired by Phantom Space 2024 — already listed in main list)
 - zero2infinity (JazzHR board at zero2infinity.applytojob.com reports inactive account — not hiring)

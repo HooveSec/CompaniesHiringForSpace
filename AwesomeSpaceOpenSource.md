@@ -40,7 +40,6 @@ Directories that go deeper than this page: [Orbital Index Awesome Space](https:/
 | NASA F´ (F Prime) | Component-based flight software and embedded systems framework from JPL | [github.com/nasa/fprime](https://github.com/nasa/fprime) |
 | Cubesat Space Protocol (libcsp) | Small C-language network stack commonly used on CubeSats | [github.com/libcsp/libcsp](https://github.com/libcsp/libcsp) |
 | LibreCube | Open CubeSat hardware/software architecture | [librecube.org](https://librecube.org/) |
-| Linux4Space | Yocto-based Linux distribution aimed at space systems | [linux4space.org](https://linux4space.org/) |
 | Open Source Satellite | Open microsatellite platform and design ecosystem | [opensourcesatellite.org](https://www.opensourcesatellite.org/) |
 
 ## Mission design and astrodynamics

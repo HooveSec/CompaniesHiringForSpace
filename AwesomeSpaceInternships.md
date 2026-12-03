@@ -28,19 +28,19 @@ Companies and agencies with space-related internship, co-op, or early-career pro
 | CesiumAstro | Austin, TX; El Segundo, CA; Westminster, CO; Melbourne, FL; other sites | Paid Summer internship/co-op tracks in systems, EE (FPGA/RF/hardware), embedded software, GNC, mechanical, manufacturing, and test | [Internships](https://jobs.lever.co/CesiumAstro) |
 | D-Orbit | Italy; other EU sites | Engineering, data/software, operations, business (internships and thesis projects) | [Careers](https://careers.dorbit.space/) |
 | Draper Laboratory | Cambridge, MA | Aerospace, cybersecurity, business/logistics (co-op program) | [Student Opportunities](https://www.draper.com/education-programs/student-opportunities) |
-| ESA | Europe | Student internships and Young Graduate Trainee programme | [Student Internships](https://www.esa.int/About_Us/Careers_at_ESA/Student_internships) |
+| ESA | Europe | Student internships for enrolled Master's students (three to six months, on site; the call is published on jobs.esa.int each November) | [Student Internships](https://www.esa.int/careers/careers/launch-your-career/entry-level-progammes/student-internships) |
 | Firefly Aerospace | USA | Engineering, manufacturing, software development, operations | [Careers](https://fireflyspace.com/careers/) |
 | Fleet Space Technologies | Adelaide, Australia; North America | Student/internship opportunities around satellite-enabled multiphysics sensing, edge compute, and constellation ops | [Careers](https://www.fleetspace.com/careers) |
 | General Atomics | San Diego, CA | Varies by year | [Careers](https://www.ga.com/careers/) |
 | GITAI | Los Angeles, CA | Mechanical, software, and satellite-bus engineering internships and co-ops | [Careers](https://gitai.tech/careers/) |
 | Gravitics | Seattle, WA | Mechanical engineering internships on commercial space-station modules and orbital carriers | [Internships](https://job-boards.greenhouse.io/graviticsinc) |
 | HawkEye 360 | Herndon, VA | Engineering, RF signal analysis, business/sales, program management | [Careers](https://job-boards.greenhouse.io/hawkeye360) |
-| Honeybee Robotics | Los Angeles, CA; Denver, CO | Mechanical engineering, electrical engineering, manufacturing, test engineering | [Internships](https://www.honeybeerobotics.com/about-us/internships/) |
+| Honeybee Robotics | Los Angeles, CA; Denver, CO | Mechanical engineering, electrical engineering, manufacturing, test engineering | [Internships](https://www.blueorigin.com/careers/internships) |
 | ICEYE | Espoo, Finland; Poland; USA | Satellite operations, flight dynamics, full-stack/software, satellite production | [Careers](https://www.iceye.com/careers/positions) |
 | Impulse Space | Redondo Beach, CA | Propulsion, avionics/RF, space operations, spacecraft integration | [Careers](https://www.impulsespace.com/careers) |
 | Intuitive Machines | Houston, TX | Software engineering, propulsion, general/lunar research engineering | [Students](https://careers.intuitive.com/en/career-opportunities/students-and-university/) |
 | Inversion Space | Playa Vista / Los Angeles, CA | Paid Summer 2027 engineering internships (avionics embedded software, avionics mechanical, manufacturing, mechanical, RF) for orbital reentry vehicles | [Internships](https://job-boards.greenhouse.io/inversionspace) |
-| Iridium | McLean, VA; Tempe, AZ; other USA sites | Engineering, operations, business (seasonal internships) | [Careers](https://careers-iridium.icims.com/jobs/intro) |
+| Iridium | McLean, VA; Tempe, AZ; other USA sites | Engineering, operations, business (seasonal internships) | [Careers](https://www.iridium.com/company/careers/internships) |
 | Isar Aerospace | Ottobrunn / Parsdorf, Germany | Launch-vehicle and propulsion internships (plus related business tracks) for Spectrum smallsat launch | [Careers](https://www.isaraerospace.com/career) |
 | ispace | Tokyo, Japan; Luxembourg; USA | Structured internship program across lunar lander / rover engineering and operations (citizenship and site rules vary) | [Internship program](https://www.ispace-inc.com/careers/internship-program-en/) |
 | Johns Hopkins Applied Physics Laboratory | Laurel, MD | Pathways college internship program, including civil space and national-security space work | [Internships](https://www.jhuapl.edu/careers/internships) |
@@ -55,20 +55,21 @@ Companies and agencies with space-related internship, co-op, or early-career pro
 | MDA | Canada, USA, UK | Communications, Earth observation, and space exploration | [Careers](https://mda.space/careers) |
 | Muon Space | San Jose / Mountain View, CA; Woodbridge, VA | Summer internships across flight software, GNC, mission architecture, AIT/environmental test, electrical, thermal, and applied science | [Internships](https://job-boards.greenhouse.io/muonspace) |
 | Mynaric (Rocket Lab) | Munich, Germany | Laser communications | [Careers](https://mynaric.com/careers/all-open-positions/) |
-| NASA | USA, international | Various STEM internship programs | [NASA Internships](https://stemgateway.nasa.gov/public/s/explore-opportunities) |
+| NASA | USA, international | Various STEM internship programs | [NASA Internships](https://www.nasa.gov/learning-resources/internship-programs/) |
 | NASA JPL (Caltech-managed) | Pasadena, CA | Year-round and SURF research internships across STEM disciplines | [JPL Internships](https://www.jpl.nasa.gov/edu/internships/) |
 | National Radio Astronomy Observatory | Virginia | Various student programs | [Student Programs](https://science.nrao.edu/opportunities/student-programs/sos) |
-| Northrop Grumman Space | USA, Europe, Australia | Various positions | [Internships](https://www.northropgrumman.com/jobs?_job_experience=entry-level&job_level=intern) |
+| Northrop Grumman Space | USA, Europe, Australia | Various positions | [Internships](https://jobs.northropgrumman.com/careers?query=intern) |
 | OHB | Bremen, Germany; other European sites | Internships, bachelor's/master's theses, and work-study roles in space systems and launch | [Students](https://www.ohb.de/en/career/students) |
 | Omitron | Colorado Springs, CO; Dahlgren, VA; Vandenberg, CA; Washington, DC | Paid aerospace internships in mission ops, flight dynamics, orbital safety, and related engineering for civil/defense space programs | [Careers](https://www.omitron.com/careers) |
 | OneWeb (Eutelsat Group) | UK, USA, international | Engineering, business, software development, finance, HR | [Careers](https://careers.eutelsat.com/search/) |
-| Planet Labs | USA, international | Engineering, business, software development, finance, HR | [Careers](https://www.planet.com/careers/) |
+| Planet Labs | USA, international | Engineering, business, software development, finance, HR | [Careers](https://www.planet.com/company/careers/) |
 | Redwire Space | Jacksonville, FL; Goleta, CA; other US sites | Engineering (RF systems, mechanical) — R.I.S.E. internship program | [Internships](https://careers.rdw.com/internships) |
 | Relativity Space | California | Launch-related positions | [Careers](https://www.relativityspace.com/careers) |
-| Rocket Lab | USA, New Zealand, Australia | Engineering, manufacturing, software development, operations | [Internships](https://www.rocketlabusa.com/careers/internships/) |
+| Rocket Lab | USA, New Zealand, Australia | Engineering, manufacturing, software development, operations | [Internships](https://rocketlabcorp.com/careers/internships/) |
 | Saber Astronautics | USA (Colorado lab); Australia | Paid space-engineer and software internships in mission ops / space-environment software (USA window typically March–May; Australia via DIIP) | [Internships](https://www.saberastro.com/internships) |
 | Satellogic | EU | Earth observation satellites | [Careers](https://satellogic.bamboohr.com/careers) |
-| Sierra Nevada Corporation (SNC) | Sparks, NV; Centennial, CO; Herndon, VA; Plano, TX; Hagerstown, MD | Engineering, cybersecurity, IT, finance | [Student Careers](https://www.sncorp.com/careers/students/) |
+| Scout Space | Reston, VA | Summer 2027 internships, including computer vision and embedded firmware, on the same board as full-time roles (remote and hybrid listed) | [Internships](https://job-boards.greenhouse.io/scoutspace) |
+| Sierra Nevada Corporation (SNC) | Sparks, NV; Centennial, CO; Herndon, VA; Plano, TX; Hagerstown, MD | Engineering, cybersecurity, IT, finance | [Student Careers](https://www.sncorp.com/careers/students-early-career) |
 | Sierra Space | USA | Commercial space and defense | [Internships](https://sierraspace.com/careers/internship/) |
 | Space Dynamics Laboratory | Logan, UT; Huntsville, AL; Albuquerque, NM; other SDL sites | University internship program across sensors, spacecraft, mission systems, software, and related labs | [Internships](https://www.sdl.usu.edu/careers/internships) |
 | SpaceWorks Enterprises | Atlanta, GA | Aerospace engineering; advanced development; software; space operations; entry systems | [Internships](https://www.spaceworks.aero/internships/#open-positions) |
@@ -82,7 +83,7 @@ Companies and agencies with space-related internship, co-op, or early-career pro
 | The Exploration Company | Munich, Germany; Bordeaux, France; other EU sites | Engineering and operations around the Nyx orbital vehicle | [Careers](https://www.exploration.space/careers) |
 | True Anomaly | Denver / Centennial, CO | Engineering (mechanical/spacecraft), software/GNC, program management | [Careers](https://www.trueanomaly.space/careers) |
 | TrustPoint | Dulles, VA | Graduate engineering intern/co-op (electrical, mechanical, software, aerospace, IT) on an alternative PNT constellation | [Careers](https://trustpoint.breezy.hr/) |
-| United Launch Alliance (ULA) | Colorado, Alabama, Florida | Engineering, business, software development, finance, HR | [Careers](https://www.ulalaunch.com/careers) |
+| United Launch Alliance (ULA) | Colorado, Alabama, Florida | Engineering, business, software development, finance, HR | [Careers](https://jobs.ulalaunch.com/) |
 | Ursa Major | Berthoud, CO | Propulsion engineering, test engineering, procurement, people ops | [Careers](https://ursamajor.com/careers/) |
 | Vantor | Westminster, CO; other US/UK sites | Geospatial analysis, satellite imagery, data science, software (formerly Maxar Intelligence) | [Careers](https://vantor.com/careers/) |
 | Varda Space | El Segundo, CA | LEO space infrastructure / in-space manufacturing | [Careers](https://www.varda.com/careers#open-positions) |

@@ -75,4 +75,3 @@ U.S. and international conferences useful for space careers, space cybersecurity
 | World Space Business Week (WSBW) | Paris, France | September | Novaspace-organized C-level gathering for space/satellite business leaders; includes Space Defense & Security Summit and Space Innovation Summit | [Link](https://wsbw.com/) |
 | Worldwide Advanced Manufacturing Symposium (WAMS) | Noordwijk, Netherlands (ESA-ESTEC) | June | ESA-hosted symposium on advanced/additive manufacturing technologies enabling space applications | [Link](https://www.ncdmm.org/events/worldwide-advanced-manufacturing-symposium-wams-2026/) |
 
-Additional events are catalogued on the public [Space Industry Database events calendar](https://spaceindustrydatabase.com/index.php/events).
