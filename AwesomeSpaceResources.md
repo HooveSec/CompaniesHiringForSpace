@@ -20,6 +20,7 @@ Job boards, communities, education and fellowships, and clearance starting point
 | IntelligenceCareers.gov | Official U.S. Intelligence Community careers site | [intelligencecareers.gov](https://www.intelligencecareers.gov/) |
 | ESA careers | European Space Agency jobs, including the student-internship call published each November | [Careers at ESA](https://www.esa.int/careers/careers) |
 | ESA jobs portal | Vacancy listings for the careers pages above | [jobs.esa.int](https://jobs.esa.int/) |
+| SpaceJobs.Now | Space-industry job board with employer-sourced listings and a filterable list of current aerospace internships and co-ops | [Space internships and co-ops](https://spacejobs.now/space-internships) |
 | Space-Careers | Space-industry job search and career guides | [space-careers.com](https://www.space-careers.com/) |
 | Space Talent | Jobs, mentorship, and community from Space Capital | [spacecapital.com/talent](https://www.spacecapital.com/talent) |
 | ClearanceJobs | Commercial career network for people who already hold a U.S. federal security clearance | [clearancejobs.com](https://www.clearancejobs.com/) |
